@@ -1,1 +1,1 @@
-[https://robotpy.readthedocs.io/en/stable/](RobotPy Documentation)
+[RobotPy Documentation](https://robotpy.readthedocs.io/en/stable/)
